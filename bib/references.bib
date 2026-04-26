@@ -1,0 +1,495 @@
+@ARTICLE{Belkin2003-at,
+  title     = "Laplacian eigenmaps for dimensionality reduction and data
+               representation",
+  author    = "Belkin, Mikhail and Niyogi, Partha",
+  abstract  = "One of the central problems in machine learning and pattern
+               recognition is to develop appropriate representations for
+               complex data. We consider the problem of constructing a
+               representation for data lying on a low-dimensional manifold
+               embedded in a high-dimensional space. Drawing on the
+               correspondence between the graph Laplacian, the Laplace Beltrami
+               operator on the manifold, and the connections to the heat
+               equation, we propose a geometrically motivated algorithm for
+               representing the high-dimensional data. The algorithm provides a
+               computationally efficient approach to nonlinear dimensionality
+               reduction that has locality-preserving properties and a natural
+               connection to clustering. Some potential applications and
+               illustrative examples are discussed.",
+  journal   = "Neural Comput.",
+  publisher = "MIT Press - Journals",
+  volume    =  15,
+  number    =  6,
+  pages     = "1373--1396",
+  month     =  jun,
+  year      =  2003,
+  language  = "en"
+}
+
+@ARTICLE{Cai2018-ut,
+  title     = "A comprehensive survey of graph embedding: Problems, techniques,
+               and applications",
+  author    = "Cai, Hongyun and Zheng, Vincent W and Chang, Kevin Chen-Chuan",
+  abstract  = "Graph is an important data representation which appears in a
+               wide diversity of real-world scenarios. Effective graph
+               analytics provides users a deeper understanding of what is
+               behind the data, and thus can benefit a lot of useful
+               applications such as node classification, node recommendation,
+               link prediction, etc. However, most graph analytics methods
+               suffer the high computation and space cost. Graph embedding is
+               an effective yet efficient way to solve the graph analytics
+               problem. It converts the graph data into a low dimensional space
+               in which the graph structural information and graph properties
+               are maximumly preserved. In this survey, we conduct a
+               comprehensive review of the literature in graph embedding. We
+               first introduce the formal definition of graph embedding as well
+               as the related concepts. After that, we propose two taxonomies
+               of graph embedding which correspond to what challenges exist in
+               different graph embedding problem settings and how the existing
+               work addresses these challenges in their solutions. Finally, we
+               summarize the applications that graph embedding enables and
+               suggest four promising future research directions in terms of
+               computation efficiency, problem settings, techniques, and
+               application scenarios.",
+  journal   = "IEEE Trans. Knowl. Data Eng.",
+  publisher = "Institute of Electrical and Electronics Engineers (IEEE)",
+  volume    =  30,
+  number    =  9,
+  pages     = "1616--1637",
+  month     =  sep,
+  year      =  2018,
+  copyright = "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+}
+
+@INPROCEEDINGS{Cao2015-xq,
+  title           = "{GraRep}",
+  booktitle       = "Proceedings of the 24th {ACM} International on Conference
+                     on Information and Knowledge Management",
+  author          = "Cao, Shaosheng and Lu, Wei and Xu, Qiongkai",
+  abstract        = "In this paper, we present \{GraRep\}, a novel model for
+                     learning vertex representations of weighted graphs. This
+                     model learns low dimensional vectors to represent vertices
+                     appearing in a graph and, unlike existing work, integrates
+                     global structural information of the graph into the
+                     learning process. We also formally analyze the connections
+                     between our work and several previous research efforts,
+                     including the DeepWalk model of Perozzi et al. as well as
+                     the skip-gram model with negative sampling of Mikolov et
+                     al.",
+  publisher       = "ACM",
+  month           =  oct,
+  year            =  2015,
+  address         = "New York, NY, USA",
+  copyright       = "http://www.acm.org/publications/policies/copyright\_policy\#Background",
+  conference      = "CIKM'15: 24th ACM International Conference on Information
+                     and Knowledge Management",
+  location        = "Melbourne Australia"
+}
+
+@ARTICLE{Hara2018-xv,
+  title     = "Approximate and exact enumeration of rule models",
+  author    = "Hara, Satoshi and Ishihata, Masakazu",
+  abstract  = "In machine learning, rule models are one of the most popular
+               choices when model interpretability is the primary concern.
+               Ordinary, a single model is obtained by solving an optimization
+               problem, and the resulting model is interpreted as the one that
+               best explains the data. In this study, instead of finding a
+               single rule model, we propose algorithms for enumerating
+               multiple rule models. Model enumeration is useful in practice
+               when (i) users want to choose a model that is particularly
+               suited to their task knowledge, or (ii) users want to obtain
+               several possible mechanisms that could be underlying the data to
+               use as hypotheses for further scientific studies. To this end,
+               we propose two enumeration algorithms: an approximate algorithm
+               and an exact algorithm. We prove that these algorithms can
+               enumerate models in a descending order of their objective
+               function values approximately and exactly. We then confirm our
+               theoretical results through experiments on real-world data. We
+               also show that, by using the proposed enumeration algorithms, we
+               can find several different models of almost equal quality.",
+  journal   = "Proc. Conf. AAAI Artif. Intell.",
+  publisher = "Association for the Advancement of Artificial Intelligence
+               (AAAI)",
+  volume    =  32,
+  number    =  1,
+  month     =  apr,
+  year      =  2018
+}
+
+@ARTICLE{Denton2015-gc,
+  title         = "Deep generative image models using a Laplacian pyramid of
+                   adversarial networks",
+  author        = "Denton, Emily and Chintala, Soumith and Szlam, Arthur and
+                   Fergus, Rob",
+  abstract      = "In this paper we introduce a generative parametric model
+                   capable of producing high quality samples of natural images.
+                   Our approach uses a cascade of convolutional networks within
+                   a Laplacian pyramid framework to generate images in a
+                   coarse-to-fine fashion. At each level of the pyramid, a
+                   separate generative convnet model is trained using the
+                   Generative Adversarial Nets (GAN) approach (Goodfellow et
+                   al.). Samples drawn from our model are of significantly
+                   higher quality than alternate approaches. In a quantitative
+                   assessment by human evaluators, our CIFAR10 samples were
+                   mistaken for real images around 40\% of the time, compared
+                   to 10\% for samples drawn from a GAN baseline model. We also
+                   show samples from models trained on the higher resolution
+                   images of the LSUN scene dataset.",
+  month         =  jun,
+  year          =  2015,
+  copyright     = "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  archivePrefix = "arXiv",
+  primaryClass  = "cs.CV",
+  eprint        = "1506.05751"
+}
+
+@ARTICLE{Grover2016-ej,
+  title     = "Node2vec: Scalable feature learning for networks",
+  author    = "Grover, Aditya and Leskovec, Jure",
+  abstract  = "Prediction tasks over nodes and edges in networks require
+               careful effort in engineering features used by learning
+               algorithms. Recent research in the broader field of
+               representation learning has led to significant progress in
+               automating prediction by learning the features themselves.
+               However, present feature learning approaches are not expressive
+               enough to capture the diversity of connectivity patterns
+               observed in networks. Here we propose node2vec, an algorithmic
+               framework for learning continuous feature representations for
+               nodes in networks. In node2vec, we learn a mapping of nodes to a
+               low-dimensional space of features that maximizes the likelihood
+               of preserving network neighborhoods of nodes. We define a
+               flexible notion of a node's network neighborhood and design a
+               biased random walk procedure, which efficiently explores diverse
+               neighborhoods. Our algorithm generalizes prior work which is
+               based on rigid notions of network neighborhoods, and we argue
+               that the added flexibility in exploring neighborhoods is the key
+               to learning richer representations. We demonstrate the efficacy
+               of node2vec over existing state-of-the-art techniques on
+               multi-label classification and link prediction in several
+               real-world networks from diverse domains. Taken together, our
+               work represents a new way for efficiently learning
+               state-of-the-art task-independent representations in complex
+               networks.",
+  journal   = "KDD",
+  publisher = "ACM",
+  volume    =  2016,
+  pages     = "855--864",
+  month     =  aug,
+  year      =  2016,
+  address   = "New York, NY, USA",
+  keywords  = "Algorithms; Experimentation; Feature learning; Graph
+               representations; Information networks; Node embeddings",
+  copyright = "http://www.acm.org/publications/policies/copyright\_policy\#Background",
+  language  = "en"
+}
+
+@ARTICLE{Kipf2016-hc,
+  title         = "Semi-supervised classification with graph convolutional
+                   networks",
+  author        = "Kipf, Thomas N and Welling, Max",
+  abstract      = "We present a scalable approach for semi-supervised learning
+                   on graph-structured data that is based on an efficient
+                   variant of convolutional neural networks which operate
+                   directly on graphs. We motivate the choice of our
+                   convolutional architecture via a localized first-order
+                   approximation of spectral graph convolutions. Our model
+                   scales linearly in the number of graph edges and learns
+                   hidden layer representations that encode both local graph
+                   structure and features of nodes. In a number of experiments
+                   on citation networks and on a knowledge graph dataset we
+                   demonstrate that our approach outperforms related methods by
+                   a significant margin.",
+  month         =  sep,
+  year          =  2016,
+  copyright     = "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  archivePrefix = "arXiv",
+  primaryClass  = "cs.LG",
+  eprint        = "1609.02907"
+}
+
+@ARTICLE{Liu2025-lt,
+  title     = "Multiscale structural information-based Laplacian generative
+               adversarial network representation learning",
+  author    = "Liu, Yan and Chen, Xi and Lu, Zheng and Wu, Ziyue",
+  abstract  = "In recent years, network representation learning (NRL) has
+               attracted increasing attention due to its efficiency and
+               effectiveness to analyze network structural data. NRL aims to
+               learn low-dimensional representations of nodes while preserving
+               their structural information, and preserving multiscale
+               structural information of nodes is important for NRL. Deep
+               learning-based algorithms are popular owing to their good
+               performance to learn network representations, but they lack
+               sufficient interpretability as closed boxes. In this study, we
+               propose a novel algorithm called Multiscale structural
+               information-based Laplacian generative adversarial Network
+               Representation Learning (MLNRL). This algorithm consists of two
+               components: 1) multiscale structural information preserving
+               component, where a shift positive pointwise mutual information
+               matrix (SPPMI) is calculated for storing multiscale structural
+               information; 2) Laplacian generative adversarial learning
+               component, where the ideas of Laplacian pyramid and generative
+               adversarial networks are leveraged to generate robust and
+               meaningful representations. We apply our model to three
+               downstream tasks on real-world datasets for evaluation, and the
+               results show that our model outperforms the baselines in almost
+               all cases. Then, we perform an ablation study and verified the
+               necessity of both components. We also investigate the
+               hyperparameter sensitivity to prove the robustness of MLNRL.",
+  journal   = "IEEE Access",
+  publisher = "Institute of Electrical and Electronics Engineers (IEEE)",
+  volume    =  13,
+  pages     = "67966--67976",
+  year      =  2025,
+  copyright = "https://creativecommons.org/licenses/by/4.0/legalcode"
+}
+
+@INPROCEEDINGS{Perozzi2014-wy,
+  title           = "{DeepWalk}",
+  booktitle       = "Proceedings of the 20th {ACM} {SIGKDD} international
+                     conference on Knowledge discovery and data mining",
+  author          = "Perozzi, Bryan and Al-Rfou, Rami and Skiena, Steven",
+  abstract        = "We present DeepWalk, a novel approach for learning latent
+                     representations of vertices in a network. These latent
+                     representations encode social relations in a continuous
+                     vector space, which is easily exploited by statistical
+                     models. DeepWalk generalizes recent advancements in
+                     language modeling and unsupervised feature learning (or
+                     deep learning) from sequences of words to graphs.",
+  publisher       = "ACM",
+  month           =  aug,
+  year            =  2014,
+  address         = "New York, NY, USA",
+  conference      = "KDD '14: The 20th ACM SIGKDD International Conference on
+                     Knowledge Discovery and Data Mining",
+  location        = "New York New York USA"
+}
+
+@INPROCEEDINGS{Ribeiro2017-my,
+  title           = "Struc2vec",
+  booktitle       = "Proceedings of the 23rd {ACM} {SIGKDD} International
+                     Conference on Knowledge Discovery and Data Mining",
+  author          = "Ribeiro, Leonardo F R and Saverese, Pedro H P and
+                     Figueiredo, Daniel R",
+  abstract        = "Structural identity is a concept of symmetry in which
+                     network nodes are\textbackslashnidentified according to
+                     the network structure and their relationship to
+                     other\textbackslashnnodes. Structural identity has been
+                     studied in theory and practice over the\textbackslashnpast
+                     decades, but only recently has it been addressed with
+                     representational\textbackslashnlearning techniques. This
+                     work presents struc2vec, a novel and
+                     flexible\textbackslashnframework for learning latent
+                     representations for the structural identity
+                     of\textbackslashnnodes. struc2vec uses a hierarchy to
+                     measure node similarity at different\textbackslashnscales,
+                     and constructs a multilayer graph to encode structural
+                     similarities and{\ng} structural context for nodes.
+                     Numerical experiments indicate
+                     that\textbackslashnstate-of-the-art techniques for
+                     learning node representations fail in
+                     capturing\textbackslashnstronger notions of structural
+                     identity, while struc2vec exhibits much
+                     superior\textbackslashnperformance in this task, as it
+                     overcomes limitations of prior approaches. As
+                     a\textbackslashnconsequence, numerical experiments
+                     indicate that struc2vec improves
+                     performance\textbackslashnon classification tasks that
+                     depend more on structural identity.\textbackslashn",
+  publisher       = "ACM",
+  month           =  aug,
+  year            =  2017,
+  address         = "New York, NY, USA",
+  copyright       = "http://www.acm.org/publications/policies/copyright\_policy\#Background",
+  conference      = "KDD '17: The 23rd ACM SIGKDD International Conference on
+                     Knowledge Discovery and Data Mining",
+  location        = "Halifax NS Canada"
+}
+
+@INPROCEEDINGS{Tsitsulin2018-ev,
+  title           = "{VERSE}",
+  booktitle       = "Proceedings of the 2018 World Wide Web Conference on World
+                     Wide Web - {WWW} '18",
+  author          = "Tsitsulin, Anton and Mottin, Davide and Karras, Panagiotis
+                     and M{\"u}ller, Emmanuel",
+  abstract        = "Embedding a web-scale information network into a
+                     low-dimensional vector space facilitates tasks such as
+                     link prediction, classification, and visualization. Past
+                     research has addressed the problem of extracting such
+                     embeddings by adopting methods from words to graphs,
+                     without defining a clearly comprehensible graph-related
+                     objective. Yet, as we show, the objectives used in past
+                     works implicitly utilize similarity measures among graph
+                     nodes. In this paper, we carry the similarity orientation
+                     of previous works to its logical conclusion; we propose
+                     VERtex Similarity Embeddings (VERSE), a simple, versatile,
+                     and memory-efficient method that derives graph embeddings
+                     explicitly calibrated to preserve the distributions of a
+                     selected vertex-to-vertex similarity measure. VERSE learns
+                     such embeddings by training a single-layer neural network.
+                     While its default, scalable version does so via sampling
+                     similarity information, we also develop a variant using
+                     the full information per vertex. Our experimental study on
+                     standard benchmarks and real-world datasets demonstrates
+                     that VERSE, instantiated with diverse similarity measures,
+                     outperforms state-of-the-art methods in terms of precision
+                     and recall in major data mining tasks and supersedes them
+                     in time and space efficiency, while the scalable
+                     sampling-based variant achieves equally good result as the
+                     non-scalable full variant.",
+  publisher       = "ACM Press",
+  pages           = "539--548",
+  year            =  2018,
+  address         = "New York, New York, USA",
+  copyright       = "https://creativecommons.org/licenses/by/4.0/",
+  conference      = "the 2018 World Wide Web Conference",
+  location        = "Lyon, France"
+}
+
+@ARTICLE{Velickovic2017-ex,
+  title         = "Graph Attention Networks",
+  author        = "Veli{\v c}kovi{\'c}, Petar and Cucurull, Guillem and
+                   Casanova, Arantxa and Romero, Adriana and Li{\`o}, Pietro
+                   and Bengio, Yoshua",
+  abstract      = "We present graph attention networks (GATs), novel neural
+                   network architectures that operate on graph-structured data,
+                   leveraging masked self-attentional layers to address the
+                   shortcomings of prior methods based on graph convolutions or
+                   their approximations. By stacking layers in which nodes are
+                   able to attend over their neighborhoods' features, we enable
+                   (implicitly) specifying different weights to different nodes
+                   in a neighborhood, without requiring any kind of costly
+                   matrix operation (such as inversion) or depending on knowing
+                   the graph structure upfront. In this way, we address several
+                   key challenges of spectral-based graph neural networks
+                   simultaneously, and make our model readily applicable to
+                   inductive as well as transductive problems. Our GAT models
+                   have achieved or matched state-of-the-art results across
+                   four established transductive and inductive graph
+                   benchmarks: the Cora, Citeseer and Pubmed citation network
+                   datasets, as well as a protein-protein interaction dataset
+                   (wherein test graphs remain unseen during training).",
+  month         =  oct,
+  year          =  2017,
+  copyright     = "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  archivePrefix = "arXiv",
+  primaryClass  = "stat.ML",
+  eprint        = "1710.10903"
+}
+
+@ARTICLE{Wang2018-xb,
+  title     = "{GraphGAN}: Graph representation learning with generative
+               adversarial nets",
+  author    = "Wang, Hongwei and Wang, Jia and Wang, Jialin and Zhao, Miao and
+               Zhang, Weinan and Zhang, Fuzheng and Xie, Xing and Guo, Minyi",
+  abstract  = "The goal of graph representation learning is to embed each
+               vertex in a graph into a low-dimensional vector space. Existing
+               graph representation learning methods can be classified into two
+               categories: generative models that learn the underlying
+               connectivity distribution in the graph, and discriminative
+               models that predict the probability of edge existence between a
+               pair of vertices. In this paper, we propose GraphGAN, an
+               innovative graph representation learning framework unifying
+               above two classes of methods, in which the generative model and
+               discriminative model play a game-theoretical minimax game.
+               Specifically, for a given vertex, the generative model tries to
+               fit its underlying true connectivity distribution over all other
+               vertices and produces ``fake'' samples to fool the
+               discriminative model, while the discriminative model tries to
+               detect whether the sampled vertex is from ground truth or
+               generated by the generative model. With the competition between
+               these two models, both of them can alternately and iteratively
+               boost their performance. Moreover, when considering the
+               implementation of generative model, we propose a novel graph
+               softmax to overcome the limitations of traditional softmax
+               function, which can be proven satisfying desirable properties of
+               normalization, graph structure awareness, and computational
+               efficiency. Through extensive experiments on real-world
+               datasets, we demonstrate that GraphGAN achieves substantial
+               gains in a variety of applications, including link prediction,
+               node classification, and recommendation, over state-of-the-art
+               baselines.",
+  journal   = "Proc. Conf. AAAI Artif. Intell.",
+  publisher = "Association for the Advancement of Artificial Intelligence
+               (AAAI)",
+  volume    =  32,
+  number    =  1,
+  month     =  apr,
+  year      =  2018
+}
+
+@ARTICLE{Yuan2023-ri,
+  title     = "Explainability in graph neural networks: A taxonomic survey",
+  author    = "Yuan, Hao and Yu, Haiyang and Gui, Shurui and Ji, Shuiwang",
+  abstract  = "Deep learning methods are achieving ever-increasing performance
+               on many artificial intelligence tasks. A major limitation of
+               deep models is that they are not amenable to interpretability.
+               This limitation can be circumvented by developing post hoc
+               techniques to explain predictions, giving rise to the area of
+               explainability. Recently, explainability of deep models on
+               images and texts has achieved significant progress. In the area
+               of graph data, graph neural networks (GNNs) and their
+               explainability are experiencing rapid developments. However,
+               there is neither a unified treatment of GNN explainability
+               methods, nor a standard benchmark and testbed for evaluations.
+               In this survey, we provide a unified and taxonomic view of
+               current GNN explainability methods. Our unified and taxonomic
+               treatments of this subject shed lights on the commonalities and
+               differences of existing methods and set the stage for further
+               methodological developments. To facilitate evaluations, we
+               provide a testbed for GNN explainability, including datasets,
+               common algorithms and evaluation metrics. Furthermore, we
+               conduct comprehensive experiments to compare and analyze the
+               performance of many techniques. Altogether, this work provides a
+               unified methodological treatment of GNN explainability and a
+               standardized testbed for evaluations.",
+  journal   = "IEEE Trans. Pattern Anal. Mach. Intell.",
+  publisher = "Institute of Electrical and Electronics Engineers (IEEE)",
+  volume    =  45,
+  number    =  5,
+  pages     = "5782--5799",
+  month     =  may,
+  year      =  2023,
+  copyright = "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html",
+  language  = "en"
+}
+
+@ARTICLE{Zhang2020-px,
+  title     = "Network representation learning: A survey",
+  author    = "Zhang, Daokun and Yin, Jie and Zhu, Xingquan and Zhang, Chengqi",
+  abstract  = "With the widespread use of information technologies, information
+               networks are becoming increasingly popular to capture complex
+               relationships across various disciplines, such as social
+               networks, citation networks, telecommunication networks, and
+               biological networks. Analyzing these networks sheds light on
+               different aspects of social life such as the structure of
+               societies, information diffusion, and communication patterns. In
+               reality, however, the large scale of information networks often
+               makes network analytic tasks computationally expensive or
+               intractable. Network representation learning has been recently
+               proposed as a new learning paradigm to embed network vertices
+               into a low-dimensional vector space, by preserving network
+               topology structure, vertex content, and other side information.
+               This facilitates the original network to be easily handled in
+               the new vector space for further analysis. In this survey, we
+               perform a comprehensive review of the current literature on
+               network representation learning in the data mining and machine
+               learning field. We propose new taxonomies to categorize and
+               summarize the state-of-the-art network representation learning
+               techniques according to the underlying learning mechanisms, the
+               network information intended to preserve, as well as the
+               algorithmic designs and methodologies. We summarize evaluation
+               protocols used for validating network representation learning
+               including published benchmark datasets, evaluation methods, and
+               open source algorithms. We also perform empirical studies to
+               compare the performance of representative algorithms on common
+               datasets, and analyze their computational complexity. Finally,
+               we suggest promising research directions to facilitate future
+               study.",
+  journal   = "IEEE Trans. Big Data",
+  publisher = "Institute of Electrical and Electronics Engineers (IEEE)",
+  volume    =  6,
+  number    =  1,
+  pages     = "3--28",
+  month     =  mar,
+  year      =  2020,
+  copyright = "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+}
